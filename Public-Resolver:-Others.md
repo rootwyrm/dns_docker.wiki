@@ -1,15 +1,25 @@
-**USE OF OTHER PUBLIC OR PAID RESOLVERS IS NOT ONLY NOT RECOMMENDED, IT IS NOT SUPPORTED!**
+## Providers Not Listed Here
+We generally will not offer specific support or make any recommendations for or against any public open resolver without our own testing. Different providers have vastly different rules and standards. **The absence of a provider from this list is not a statement for or against them; it is a statement that we simply do not know enough about them.** 
 
-## CloudFlare
-In addition to failing to filter even 5% of active threats on the Internet, CloudFlare routinely engages in manipulation, alteration, and forging of both query and response. They also have a documented track record of both paid and free services giving preferential treatment to CloudFlare customers, resulting in a 'family filter' that blocks mental health resources but permits hate groups which are CloudFlare customers. 
+dns_docker is fully capable and tested to work with nearly any resolver which follows a supported DNS protocol (UDP, TCP, or TLS) including arbitrary ports. This does NOT mean that it is guaranteed to work with extended feature sets such as user reporting, non-standard extensions, or with servers which require authentication or use of tunneling protocols.
 
-**DO NOT USE CLOUDFLARE. THEY ARE NOT AN HONEST OR SECURE PROVIDER.**
+## DNSFilter
+[DNSFilter is exclusively a paid subscription service.](https://www.dnsfilter.com/pricing/) You must subscribe to DNSFilter to use their service.
 
-## OpenDNS / Cisco Umbrella
-OpenDNS requires a login and authentication process which we simply do not support at this time, nor do we have much interest in supporting it. Testing has shown their resolvers also still do not always do DNSSEC correctly, and this may reduce your network security as a result.
-
-## DNS Filter
-DNS Filter requires an authentication process which we do not support.
+DNSFilter paid subscriptions may require an authentication process which we do not support at this time. It may be possible to use dns_docker with DNSFilter by special arrangement with DNSFilter. We are open to discussing sponsorship or consulting for writing appropriate code to support DNSFilter authentication.
 
 ## Webroot
-Webroot is just plain useless, but moreover, incompatible as it acts as a local proxy installed on the client and prevents queries from being properly handled by dns_docker.
+[Webroot is exclusively a paid subscription service.](https://www.webroot.com/us/en/business/dns-protection)
+
+Webroot paid subscriptions require an authentication processes which we do not support at this time. It may be possible to use dns_docker with Webroot by special arrangement with Webroot. We are open to discussing sponsorship or consulting for writing appropriate code to support Webroot authentication.
+
+## OpenDNS / Cisco Umbrella
+OpenDNS is available as [free or paid use for home](https://www.opendns.com/home-internet-security/) or [paid subscription service for commercial activity as Cisco Umbrella.](https://umbrella.cisco.com/). If you are a business, you *must* subscribe to Cisco Umbrella.
+
+OpenDNS paid subscriptions require an authentication processes which we do not support at this time. It may be possible to use dns_docker with Cisco Umbrella by special arrangement with Cisco. We are open to discussing writing appropriate code to support OpenDNS or Cisco Umbrella authentication.
+
+## CloudFlare
+In addition to failing to filter even 5% of active threats in our testing, CloudFlare routinely engages in manipulation, alteration, and forging of both query and response. They also have a documented track record of both paid and free services giving preferential treatment to CloudFlare customers, resulting in a 'family filter' that blocks health resources but permits hate groups which are CloudFlare customers. WE DO NOT AND WILL NOT SUPPORT CLOUDFLARE AS A RESOLVING SERVICE.
+
+## Client-based Solutions
+Client-side offerings proxy or force DNS queries to another server entirely, which completely bypasses dns_docker. We do not support this and do not recommend using these offerings.
