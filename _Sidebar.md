@@ -1,0 +1,1 @@
+![Kris, it doesn't always have to be a fscking DNS problem... :-) Enjoy! -Jan-Piet](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.krisbuytaert.be%2Fimages%2FAlternativeDNS.jpg&f=1&nofb=1)
