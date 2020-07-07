@@ -36,7 +36,7 @@ Unbound will *only* load files in the pattern `/opt/rootwyrm/etc/unbound/*.conf`
 
 For example:
 * `/opt/rootwyrm/etc/unbound/rpz` == `/usr/local/etc/unbound/conf.d/rpz` 
-* `/opt/rootwyrm/etc/unbound/my_rpz.conf` containing "`zonefile: "../rpz/block_these.zone"`"
+* `/opt/rootwyrm/etc/unbound/my_rpz.conf` containing "`zonefile: "rpz/block_these.zone"`"
 * is equal to: `/usr/local/etc/unbound/conf.d/my_rpz.conf` containing "`zonefile: "/usr/local/etc/unbound/conf.d/rpz/block_these.zone"`"
 
 All certificate materials (PEM, DER, KEY, etc.) should be placed in `/opt/rootwyrm/etc/unbound/pki/`. When referenced in the configuration, the relative path is `../pki/$FILENAME` and the absolute path is `/usr/local/etc/unbound/pki/$FILENAME`. Note that the `pki` path is a volume and not a subdirectory!
