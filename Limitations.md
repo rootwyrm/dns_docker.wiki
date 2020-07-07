@@ -33,5 +33,10 @@ The nsd module is provided as a convenience authoritative as required typically 
 It is not possible to perform fully authenticated transfers of domains with Active Directory DNS servers. This is due to the technical limitations of Active Directory DNS and nsd; nsd relies on `TKEY` authentication which AD DNS does not support (including 2019.)
 
 # Functions - unbound
-## Cannot use bind as RPZ primary
+## Bind as RPZ primary frequently fails
 This is a known issue being worked on. Using a bind primary for RPZ will sometimes get zero-length transfers or mangled entries. Please do not open bugs or support cases with either NLnet or ISC regarding this; it is specific to dns_docker.
+
+## Large RPZs can cause hard-lock or total failure of RPi4
+Very large RPZ zones (>250k records) can cause a full hard-lock of RPi4's for several minutes during `check-config` and `start`. Larger sets (anything over 32MB) will cause a complete halt due to repeated IO controller crashes, indicated by a solid green LED. Unbound is, in fact, fully capable of handling sets of this size and this is purely a disk and controller issue. This same issue occurs on external USB thumb drives.
+
+Splitting large RPZ files into smaller chunks will not help because Unbound will only increase the IO load then by attempting to load in parallel. The same issue will occur with `url:` as it will download the zonefile to disk and attempt to load it. For extremely large RPZ sets the only solution at this time is to have Unbound act as a secondary to a much more powerful server, or to place all dns_docker volumes on an external disk (SSD or mechanical.)
