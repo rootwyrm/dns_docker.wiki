@@ -19,7 +19,7 @@ OpenDNS is available as [free or paid use for home](https://www.opendns.com/home
 OpenDNS paid subscriptions require an authentication processes which we do not support at this time. It may be possible to use dns_docker with Cisco Umbrella by special arrangement with Cisco. We are open to discussing writing appropriate code to support OpenDNS or Cisco Umbrella authentication.
 
 ## CloudFlare
-In addition to failing to filter even 5% of active threats in our testing, CloudFlare routinely engages in manipulation, alteration, and forging of both query and response. They also have a documented track record of both paid and free services giving preferential treatment to CloudFlare customers, resulting in a 'family filter' that blocks health resources but permits hate groups which are CloudFlare customers. WE DO NOT AND WILL NOT SUPPORT CLOUDFLARE AS A RESOLVING SERVICE.
+CloudFlare routinely engages in manipulation, alteration, and forging of both query and response. They also have a documented track record of both paid and free services giving preferential treatment to CloudFlare customers, resulting in a 'family filter' that blocks health resources but permits hate groups which are CloudFlare customers. WE DO NOT AND WILL NOT SUPPORT CLOUDFLARE AS A RESOLVING SERVICE.
 
 ## Client-based Solutions
 Client-side offerings proxy or force DNS queries to another server entirely, which completely bypasses dns_docker. We do not support this and do not recommend using these offerings.
