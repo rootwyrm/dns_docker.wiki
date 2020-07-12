@@ -21,6 +21,31 @@ Statistics:
   Latency StdDev (s):   0.005671
 ```
 
+# Performance Contrast
+The following benchmark test was performed against DNSecure running on a Raspberry Pi 3 Model A in a 'worst case' configuration and scenario, including inadequate electrical power (resulting in reduced clock), and is to illustrate the performance gap between dns_docker and DNSecure.
+
+```
+[Status] Started at: Sun Jul 12 14:54:47 2020
+[Status] Stopping after 100000 runs through file
+[Status] Testing complete (end of file)
+
+Statistics:
+
+  Queries sent:         5600000
+  Queries completed:    5600000 (100.00%)
+  Queries lost:         0 (0.00%)
+
+  Response codes:       NOERROR 5000000 (89.29%), NXDOMAIN 600000 (10.71%)
+  Average packet size:  request 29, response 75
+  Run time (s):         256.195509
+  Queries per second:   21858.306658
+
+  Average Latency (s):  0.004110 (min 0.000374, max 0.086311)
+  Latency StdDev (s):   0.001016
+```
+
+**If you need extremely high performance, you need DNSecure.**
+
 # Security Oriented
 
 ## Performance Evaluation
