@@ -21,7 +21,7 @@ Statistics:
   Latency StdDev (s):   0.005671
 ```
 
-# Performance Contrast
+# Performance Contrast - DNSecure
 The following benchmark test was performed against DNSecure running on a Raspberry Pi 3 Model A in a 'worst case' configuration and scenario, including inadequate electrical power (resulting in reduced clock), and is to illustrate the performance gap between dns_docker and DNSecure.
 
 ```
